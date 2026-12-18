@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import sys
-from src.logger import log_prediction
+
 from pathlib import Path
 from datetime import datetime, time
 from zoneinfo import ZoneInfo
@@ -10,7 +10,7 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE_DIR))
 
 from src.predict import predict_complaint, classification_model
-
+from src.logger import log_prediction
 
 ##Configure the Page
 st.set_page_config(
