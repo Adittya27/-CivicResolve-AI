@@ -1,0 +1,5 @@
+Model,Best CV F1,Best Parameters
+Logistic Regression,0.4037552547626008,{'model__C': 100}
+SVM,0.4548606454075695,{'model__C': 10}
+Weighted Logistic Regression,0.6309862159301566,{'model__C': 1}
+Weighted SVM,0.6549455125346367,{'model__C': 0.1}
