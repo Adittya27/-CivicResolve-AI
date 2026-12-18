@@ -54,6 +54,7 @@ Municipal authorities receive thousands of complaints. CivicResolve AI helps est
 - Streamlit
 - Joblib
 - Docker
+- Streamlit Community Cloud
 - Git and DVC
 
 ## Project Structure
@@ -134,3 +135,7 @@ python monitor.py
 ## Conclusion
 
 CivicResolve AI demonstrates an end-to-end machine learning solution combining regression, classification, deployment and MLOps to support municipal complaint management.
+
+## Live Application
+
+[Launch CivicResolve AI](https://civicresolveaii.streamlit.app/)
