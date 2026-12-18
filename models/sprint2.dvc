@@ -1,0 +1,6 @@
+outs:
+- md5: df4dacb829ce161ce2311ba3c72ea21a.dir
+  size: 23293921
+  nfiles: 7
+  hash: md5
+  path: sprint2
