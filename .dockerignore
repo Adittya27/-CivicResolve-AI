@@ -1,0 +1,14 @@
+venv/
+.venv/
+.git/
+.dvc/
+data/
+notebooks/
+reports/
+logs/
+models/sprint2/
+models/preprocessor.pkl
+**/__pycache__/
+**/*.pyc
+.ipynb_checkpoints/
+.vscode/

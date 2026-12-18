@@ -18,3 +18,9 @@ mlflow.db
 
 # VS Code
 .vscode/
+
+# Prediction logs
+logs/
+
+# Streamlit secrets
+.streamlit/secrets.toml
